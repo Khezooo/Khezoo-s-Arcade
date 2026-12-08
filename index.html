@@ -988,6 +988,101 @@
             castleCol: 105
         },
         {
+                id: '1-4',
+                name: 'LAVA FORTRESS',
+                theme: 'castle',
+                skyTop: '#240707',
+                skyBottom: '#6b1414',
+                groundFill: '#3b3737',
+                groundTop: '#78716c',
+                groundHighlight: '#a8a29e',
+                totalCols: 135,
+                flagCol: 126,
+                gaps: [
+                    [16, 18], [28, 30], [42, 45], [58, 61], [74, 76], [90, 93], [108, 110]
+                ],
+                pipes: [
+                    { col: 22, topRow: 10 },
+                    { col: 50, topRow: 9 },
+                    { col: 82, topRow: 9 },
+                    { col: 102, topRow: 10 }
+                ],
+                blocks: [
+                    // Opening block trio with Super Mushroom
+                    { col: 10, row: 9, type: 'brick' },
+                    { col: 11, row: 9, type: 'question', content: 'mushroom' },
+                    { col: 12, row: 9, type: 'brick' },
+
+                    // Elevated bridge over the 2nd & 3rd lava pits
+                    { col: 27, row: 9, type: 'solid' },
+                    { col: 28, row: 9, type: 'solid' },
+                    { col: 29, row: 9, type: 'solid' },
+                    { col: 30, row: 9, type: 'solid' },
+
+                    { col: 35, row: 6, type: 'question', content: 'coin' },
+                    { col: 36, row: 6, type: 'question', content: 'coin' },
+
+                    { col: 41, row: 9, type: 'brick' },
+                    { col: 42, row: 9, type: 'brick' },
+                    { col: 43, row: 9, type: 'question', content: 'coin' },
+                    { col: 44, row: 9, type: 'brick' },
+                    { col: 45, row: 9, type: 'brick' },
+
+                    // High-altitude stone walkway
+                    { col: 57, row: 8, type: 'solid' },
+                    { col: 58, row: 8, type: 'solid' },
+                    { col: 59, row: 8, type: 'question', content: 'mushroom' },
+                    { col: 60, row: 8, type: 'solid' },
+                    { col: 61, row: 8, type: 'solid' },
+
+                    // Multi-tier fortress steps
+                    { col: 68, row: 11, type: 'solid' },
+                    { col: 69, row: 11, type: 'solid' },
+                    { col: 69, row: 10, type: 'solid' },
+                    { col: 70, row: 11, type: 'solid' },
+                    { col: 70, row: 10, type: 'solid' },
+                    { col: 70, row: 9, type: 'solid' },
+
+                    // Mid-air coin run
+                    { col: 88, row: 8, type: 'brick' },
+                    { col: 89, row: 8, type: 'question', content: 'coin' },
+                    { col: 90, row: 8, type: 'question', content: 'coin' },
+                    { col: 91, row: 8, type: 'brick' },
+
+                    // Final stairs before flagpole
+                    { col: 115, row: 11, type: 'solid' },
+                    { col: 116, row: 11, type: 'solid' },
+                    { col: 116, row: 10, type: 'solid' },
+                    { col: 117, row: 11, type: 'solid' },
+                    { col: 117, row: 10, type: 'solid' },
+                    { col: 117, row: 9, type: 'solid' },
+                    { col: 118, row: 11, type: 'solid' },
+                    { col: 118, row: 10, type: 'solid' },
+                    { col: 118, row: 9, type: 'solid' },
+                    { col: 118, row: 8, type: 'solid' }
+                ],
+                coins: [
+                    { col: 17, row: 8 }, { col: 18, row: 8 },
+                    { col: 35, row: 4 }, { col: 36, row: 4 },
+                    { col: 58, row: 6 }, { col: 59, row: 6 }, { col: 60, row: 6 },
+                    { col: 75, row: 8 }, { col: 76, row: 8 },
+                    { col: 89, row: 6 }, { col: 90, row: 6 },
+                    { col: 109, row: 8 }, { col: 110, row: 8 }
+                ],
+                enemies: [
+                    { col: 20, row: 11, type: 'goomba' },
+                    { col: 33, row: 11, type: 'koopa' },
+                    { col: 47, row: 11, type: 'goomba' },
+                    { col: 54, row: 11, type: 'goomba' },
+                    { col: 65, row: 11, type: 'koopa' },
+                    { col: 79, row: 11, type: 'goomba' },
+                    { col: 86, row: 11, type: 'koopa' },
+                    { col: 97, row: 11, type: 'goomba' },
+                    { col: 99, row: 11, type: 'goomba' },
+                    { col: 112, row: 11, type: 'koopa' }
+                ]
+            },
+        {
             worldName: '2-0',
             title: 'CRYSTAL TUNDRA',
             skyTop: '#0284c7',
